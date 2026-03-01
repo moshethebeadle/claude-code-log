@@ -877,7 +877,7 @@ class MarkdownRenderer(Renderer):
 
         # Get root messages (tree), session navigation, and rendering context
         root_messages, session_nav, ctx = generate_template_messages(
-            messages, compact=self.compact
+            messages, shallow=self.shallow
         )
         self._ctx = ctx
 
